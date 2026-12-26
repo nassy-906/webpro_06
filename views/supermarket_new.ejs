@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>スーパーマーケット新規登録</title>
+</head>
+<body>
+    <h2>ご当地スーパーマーケットの新規登録</h2>
+    <form action="/supermarket" method="POST">
+        <label for="code">店舗コード:</label>
+        <input type="text" name="code" id="code" required><br>
+        <label for="name">店舗名:</label>
+        <input type="text" name="name" id="name" required><br>
+        <label for="first_store">第一店舗:</label>
+        <input type="text" name="first_store" id="first_store" required><br>
+        <label for="count">店舗数:</label>
+        <input type="text" name="count" id="count" required><br>
+        <input type="submit" value="登録">
+    </form>
+    <a href="/supermarket">店舗一覧に戻る</a>
+</body>
+</html>

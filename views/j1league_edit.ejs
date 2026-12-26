@@ -1,0 +1,22 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %>の編集</title>
+</head>
+<body>
+  <h2><%= data.name %>の編集</h2>
+  <form action="/j1league/update/<%= id %>" method="POST">
+    <table>
+      <tr><th>項目</th><th>データ</th></tr>
+      <tr><td>チームコード</td><td><input type="text" name="code" value="<%= data.code %>"></td></tr>
+      <tr><td>チーム名</td><td><input type="text" name="name" value="<%= data.name %>"></td></tr>
+      <tr><td>ホームスタジアム（所在地）</td><td><input type="text" name="stadium" value="<%= data.stadium %>"></td></tr>
+      <tr><td>過去最高順位</td><td><input type="text" name="place" value="<%= data.place %>"></td></tr>
+      <tr><td>チームカラー</td><td><input type="text" name="color" value="<%= data.color %>"></td></tr>
+    </table>
+    <input type="submit" value="登録">
+  </form>
+  <a href="/j1league">チーム一覧に戻る</a>
+</body>
+</html>
