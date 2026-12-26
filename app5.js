@@ -126,8 +126,8 @@ let station2 = [
 ];
 
 let j1league = [
-  { id: 1, code: "KAS", name: "鹿島アントラーズ", stadium: "県立カシマサッカースタジアム（茨城県）", place: "優勝", color: "ディープレッド" },
-  { id: 2, code: "MIT", name: "水戸ホーリーホック", stadium: "ケーズデンキスタジアム水戸（茨城県）", place: "J1初昇格", color: "ブルー" },
+  { id: 1, code: "KAS", name: "鹿島アントラーズ", stadium: "メルカリスタジアム（茨城県）", place: "優勝", color: "ディープレッド" },
+  { id: 2, code: "MIT", name: "水戸ホーリーホック", stadium: "水戸信用金庫スタジアム（茨城県）", place: "J1初昇格", color: "ブルー" },
   { id: 3, code: "URW", name: "浦和レッズ", stadium: "埼玉スタジアム2002（埼玉県）", place: "優勝", color: "レッド" },
   { id: 4, code: "KSR", name: "柏レイソル", stadium: "三協フロンテア柏スタジアム（千葉県）", place: "優勝", color: "イエロー" },
   { id: 5, code: "JEF", name: "ジェフユナイテッド千葉", stadium: "フクダ電子アリーナ（千葉県）", place: "3位", color: "イエロー・グリーン" },
@@ -139,10 +139,10 @@ let j1league = [
   { id: 11, code: "SMZ", name: "清水エスパルス", stadium: "IAIスタジアム日本平（静岡県）", place: "2位", color: "エスパルスオレンジ" },
   { id: 12, code: "NGE", name: "名古屋グランパス", stadium: "豊田スタジアム（愛知県）", place: "優勝", color: "グランパスレッド" },
   { id: 13, code: "KYO", name: "京都サンガF.C.", stadium: "サンガスタジアム by KYOCERA（京都府）", place: "5位", color: "パープル" },
-  { id: 14, code: "GOS", name: "ガンバ大阪", stadium: "パナソニックスタジアム吹田（大阪府）", place: "優勝", color: "ブルー・ブラック" },
-  { id: 15, code: "CRZ", name: "セレッソ大阪", stadium: "ヨドコウ桜スタジアム（大阪府）", place: "3位", color: "セレッソピンク" },
+  { id: 14, code: "GOS", name: "ガンバ大阪", stadium: "パナソニック スタジアム 吹田（大阪府）", place: "優勝", color: "ブルー・ブラック" },
+  { id: 15, code: "CRZ", name: "セレッソ大阪", stadium: "YANMAR HANASAKA STADIUM（大阪府）", place: "3位", color: "セレッソピンク" },
   { id: 16, code: "VIS", name: "ヴィッセル神戸", stadium: "ノエビアスタジアム神戸（兵庫県）", place: "優勝", color: "クリムゾンレッド" },
-  { id: 17, code: "FAG", name: "ファジアーノ岡山", stadium: "シティライトスタジアム（岡山県）", place: "J1初昇格", color: "ファジアーノレッド" },
+  { id: 17, code: "FAG", name: "ファジアーノ岡山", stadium: "JFE晴れの国スタジアム（岡山県）", place: "J1初昇格", color: "ファジアーノレッド" },
   { id: 18, code: "HIR", name: "サンフレッチェ広島", stadium: "エディオンピースウイング広島（広島県）", place: "優勝", color: "バイオレット" },
   { id: 19, code: "AVI", name: "アビスパ福岡", stadium: "ベスト電器スタジアム（福岡県）", place: "7位", color: "ネイビー" },
   { id: 20, code: "VVR", name: "V・ファーレン長崎", stadium: "PEACE STADIUM Connected by SoftBank（長崎県）", place: "18位", color: "ブルー・オレンジ" }
@@ -162,9 +162,9 @@ let j2league = [
   { id: 11, code: "ALB", name: "アルビレックス新潟", stadium: "デンカビッグスワンスタジアム（新潟県）", place: "J1 6位", color: "オレンジ" },
   { id: 12, code: "VEN", name: "ヴァンフォーレ甲府", stadium: "JIT リサイクルインク スタジアム（山梨県）", place: "J1 13位", color: "ブルー" },
   { id: 13, code: "KAT", name: "カターレ富山", stadium: "富山県総合運動公園陸上競技場（富山県）", place: "J2 16位", color: "ブルー" },
-  { id: 14, code: "JUB", name: "ジュビロ磐田", stadium: "ヤマハスタジアム（静岡県）", place: "J1 優勝", color: "サックスブルー" },
+  { id: 14, code: "JUB", name: "ジュビロ磐田", stadium: "ヤマハスタジアム(磐田)（静岡県）", place: "J1 優勝", color: "サックスブルー" },
   { id: 15, code: "FUJ", name: "藤枝MYFC", stadium: "藤枝総合運動公園サッカー場（静岡県）", place: "J2 12位", color: "藤色" },
-  { id: 16, code: "TOK", name: "徳島ヴォルティス", stadium: "鳴門・大塚スポーツパーク ポカリスエットスタジアム（徳島県）", place: "J1 17位", color: "ブルー" },
+  { id: 16, code: "TOK", name: "徳島ヴォルティス", stadium: "鳴門・大塚スポーツパークポカリスエットスタジアム（徳島県）", place: "J1 17位", color: "ブルー" },
   { id: 17, code: "IMA", name: "FC今治", stadium: "アシックス里山スタジアム（愛媛県）", place: "J2初昇格", color: "ブルー" },
   { id: 18, code: "SAG", name: "サガン鳥栖", stadium: "駅前不動産スタジアム（佐賀県）", place: "J1 5位", color: "サガンブルー" },
   { id: 19, code: "OIT", name: "大分トリニータ", stadium: "クラサスドーム大分（大分県）", place: "J1 4位", color: "ブルー" },
